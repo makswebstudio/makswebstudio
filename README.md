@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi, I'm Maksym
 
-<!--
-**makswebstudio/makswebstudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Founder of MaksWebStudio
 
-Here are some ideas to get you started:
+💻 Frontend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤖 AI-powered Websites
+
+📍 Lviv, Ukraine 🇺🇦
+
+---
+
+## 🛠 Tech Stack
+
+HTML • CSS • JavaScript • React • Git • GitHub • AI
+
+---
+
+## 🚀 Current Project
+
+🔥 Project100000
+
+Building a modern web studio from scratch.
+
+---
+
+## 🎯 Goals for 2026
+
+- Build 10 high-quality websites
+- Get first long-term clients
+- Launch MaksWebStudio
+- Help businesses grow online
+
+---
+
+## 📫 Contact
+
+📧 max.webstudio.lviv
+
+🌐 (пізніше додамо сайт)
